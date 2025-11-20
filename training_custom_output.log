@@ -1,0 +1,508 @@
+wandb: Currently logged in as: nkje24 (nkje24-aalborg-universitet) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run shwbnrw2
+wandb: Tracking run with wandb version 0.23.0
+wandb: Run data is saved locally in /home/nanna-krogh-jensen/Desktop/ZHZ (Copy 2)/wandb/run-20251118_134812-shwbnrw2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run balmy-snow-10
+wandb: View project at https://wandb.ai/nkje24-aalborg-universitet/horses-vs-zebras
+wandb: View run at https://wandb.ai/nkje24-aalborg-universitet/horses-vs-zebras/runs/shwbnrw2
+Using device: cuda:0
+Train samples: 2094
+Val   samples: 320
+Test  samples: 202
+Detected classes: ['hest', 'zebra']
+[Custom ResNet-18] Trainable parameters: 11177538
+
+Epoch 1/50
+  [Batch 10/66] Train Loss: 0.9570
+  [Batch 20/66] Train Loss: 0.2864
+  [Batch 30/66] Train Loss: 0.4859
+  [Batch 40/66] Train Loss: 0.2450
+  [Batch 50/66] Train Loss: 0.1960
+  [Batch 60/66] Train Loss: 0.2425
+Epoch 1: Train Loss=0.3505, Train Acc=84.43% | Val Loss=0.4393, Val Acc=79.38%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 2/50
+  [Batch 10/66] Train Loss: 0.1556
+  [Batch 20/66] Train Loss: 0.2730
+  [Batch 30/66] Train Loss: 0.2241
+  [Batch 40/66] Train Loss: 0.0841
+  [Batch 50/66] Train Loss: 0.2459
+  [Batch 60/66] Train Loss: 0.1603
+Epoch 2: Train Loss=0.2650, Train Acc=89.73% | Val Loss=0.7484, Val Acc=75.62%
+
+Epoch 3/50
+  [Batch 10/66] Train Loss: 0.2648
+  [Batch 20/66] Train Loss: 0.2977
+  [Batch 30/66] Train Loss: 0.3268
+  [Batch 40/66] Train Loss: 0.2560
+  [Batch 50/66] Train Loss: 0.2975
+  [Batch 60/66] Train Loss: 0.2507
+Epoch 3: Train Loss=0.2783, Train Acc=88.73% | Val Loss=0.4144, Val Acc=82.19%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 4/50
+  [Batch 10/66] Train Loss: 0.3038
+  [Batch 20/66] Train Loss: 0.2325
+  [Batch 30/66] Train Loss: 0.2975
+  [Batch 40/66] Train Loss: 0.0737
+  [Batch 50/66] Train Loss: 0.1339
+  [Batch 60/66] Train Loss: 0.1104
+Epoch 4: Train Loss=0.2220, Train Acc=91.02% | Val Loss=0.2080, Val Acc=91.56%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 5/50
+  [Batch 10/66] Train Loss: 0.1330
+  [Batch 20/66] Train Loss: 0.1153
+  [Batch 30/66] Train Loss: 0.1162
+  [Batch 40/66] Train Loss: 0.1459
+  [Batch 50/66] Train Loss: 0.2052
+  [Batch 60/66] Train Loss: 0.1312
+Epoch 5: Train Loss=0.2144, Train Acc=91.12% | Val Loss=0.3999, Val Acc=83.75%
+
+Epoch 6/50
+  [Batch 10/66] Train Loss: 0.3178
+  [Batch 20/66] Train Loss: 0.2065
+  [Batch 30/66] Train Loss: 0.2548
+  [Batch 40/66] Train Loss: 0.1666
+  [Batch 50/66] Train Loss: 0.1853
+  [Batch 60/66] Train Loss: 0.1249
+Epoch 6: Train Loss=0.2244, Train Acc=90.69% | Val Loss=0.3241, Val Acc=82.81%
+
+Epoch 7/50
+  [Batch 10/66] Train Loss: 0.1738
+  [Batch 20/66] Train Loss: 0.0258
+  [Batch 30/66] Train Loss: 0.2438
+  [Batch 40/66] Train Loss: 0.1084
+  [Batch 50/66] Train Loss: 0.3775
+  [Batch 60/66] Train Loss: 0.1731
+Epoch 7: Train Loss=0.2030, Train Acc=91.93% | Val Loss=0.1901, Val Acc=91.88%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 8/50
+  [Batch 10/66] Train Loss: 0.0935
+  [Batch 20/66] Train Loss: 0.1810
+  [Batch 30/66] Train Loss: 0.1939
+  [Batch 40/66] Train Loss: 0.2760
+  [Batch 50/66] Train Loss: 0.3234
+  [Batch 60/66] Train Loss: 0.1741
+Epoch 8: Train Loss=0.1968, Train Acc=91.98% | Val Loss=0.1590, Val Acc=93.75%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 9/50
+  [Batch 10/66] Train Loss: 0.3389
+  [Batch 20/66] Train Loss: 0.1956
+  [Batch 30/66] Train Loss: 0.1471
+  [Batch 40/66] Train Loss: 0.0792
+  [Batch 50/66] Train Loss: 0.2482
+  [Batch 60/66] Train Loss: 0.1708
+Epoch 9: Train Loss=0.1740, Train Acc=92.55% | Val Loss=0.1948, Val Acc=91.25%
+
+Epoch 10/50
+  [Batch 10/66] Train Loss: 0.2535
+  [Batch 20/66] Train Loss: 0.4021
+  [Batch 30/66] Train Loss: 0.1263
+  [Batch 40/66] Train Loss: 0.0817
+  [Batch 50/66] Train Loss: 0.0851
+  [Batch 60/66] Train Loss: 0.1097
+Epoch 10: Train Loss=0.1789, Train Acc=93.08% | Val Loss=0.2466, Val Acc=89.06%
+
+Epoch 11/50
+  [Batch 10/66] Train Loss: 0.1765
+  [Batch 20/66] Train Loss: 0.1537
+  [Batch 30/66] Train Loss: 0.1233
+  [Batch 40/66] Train Loss: 0.1800
+  [Batch 50/66] Train Loss: 0.2254
+  [Batch 60/66] Train Loss: 0.1006
+Epoch 11: Train Loss=0.1677, Train Acc=92.88% | Val Loss=0.2411, Val Acc=88.12%
+
+Epoch 12/50
+  [Batch 10/66] Train Loss: 0.0698
+  [Batch 20/66] Train Loss: 0.1512
+  [Batch 30/66] Train Loss: 0.1154
+  [Batch 40/66] Train Loss: 0.0819
+  [Batch 50/66] Train Loss: 0.1291
+  [Batch 60/66] Train Loss: 0.1133
+Epoch 12: Train Loss=0.1577, Train Acc=93.70% | Val Loss=0.1520, Val Acc=93.44%
+
+Epoch 13/50
+  [Batch 10/66] Train Loss: 0.1088
+  [Batch 20/66] Train Loss: 0.1775
+  [Batch 30/66] Train Loss: 0.0726
+  [Batch 40/66] Train Loss: 0.1103
+  [Batch 50/66] Train Loss: 0.1183
+  [Batch 60/66] Train Loss: 0.1493
+Epoch 13: Train Loss=0.1379, Train Acc=94.51% | Val Loss=0.2125, Val Acc=90.62%
+
+Epoch 14/50
+  [Batch 10/66] Train Loss: 0.1341
+  [Batch 20/66] Train Loss: 0.1725
+  [Batch 30/66] Train Loss: 0.1698
+  [Batch 40/66] Train Loss: 0.0787
+  [Batch 50/66] Train Loss: 0.1472
+  [Batch 60/66] Train Loss: 0.1666
+Epoch 14: Train Loss=0.1514, Train Acc=94.22% | Val Loss=0.1235, Val Acc=94.06%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 15/50
+  [Batch 10/66] Train Loss: 0.1643
+  [Batch 20/66] Train Loss: 0.0646
+  [Batch 30/66] Train Loss: 0.0882
+  [Batch 40/66] Train Loss: 0.2328
+  [Batch 50/66] Train Loss: 0.1860
+  [Batch 60/66] Train Loss: 0.1389
+Epoch 15: Train Loss=0.1356, Train Acc=94.36% | Val Loss=1.7574, Val Acc=72.81%
+
+Epoch 16/50
+  [Batch 10/66] Train Loss: 0.2096
+  [Batch 20/66] Train Loss: 0.0665
+  [Batch 30/66] Train Loss: 0.0687
+  [Batch 40/66] Train Loss: 0.1215
+  [Batch 50/66] Train Loss: 0.1276
+  [Batch 60/66] Train Loss: 0.0723
+Epoch 16: Train Loss=0.1127, Train Acc=95.46% | Val Loss=0.1387, Val Acc=94.69%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 17/50
+  [Batch 10/66] Train Loss: 0.1065
+  [Batch 20/66] Train Loss: 0.1725
+  [Batch 30/66] Train Loss: 0.1403
+  [Batch 40/66] Train Loss: 0.0370
+  [Batch 50/66] Train Loss: 0.1189
+  [Batch 60/66] Train Loss: 0.0216
+Epoch 17: Train Loss=0.1103, Train Acc=95.94% | Val Loss=0.1627, Val Acc=91.88%
+
+Epoch 18/50
+  [Batch 10/66] Train Loss: 0.0723
+  [Batch 20/66] Train Loss: 0.0679
+  [Batch 30/66] Train Loss: 0.0967
+  [Batch 40/66] Train Loss: 0.0300
+  [Batch 50/66] Train Loss: 0.1438
+  [Batch 60/66] Train Loss: 0.1716
+Epoch 18: Train Loss=0.1169, Train Acc=95.80% | Val Loss=0.1243, Val Acc=95.62%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 19/50
+  [Batch 10/66] Train Loss: 0.0610
+  [Batch 20/66] Train Loss: 0.2230
+  [Batch 30/66] Train Loss: 0.0513
+  [Batch 40/66] Train Loss: 0.0585
+  [Batch 50/66] Train Loss: 0.2205
+  [Batch 60/66] Train Loss: 0.0679
+Epoch 19: Train Loss=0.0925, Train Acc=96.42% | Val Loss=0.1012, Val Acc=96.25%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 20/50
+  [Batch 10/66] Train Loss: 0.1431
+  [Batch 20/66] Train Loss: 0.1157
+  [Batch 30/66] Train Loss: 0.0537
+  [Batch 40/66] Train Loss: 0.1838
+  [Batch 50/66] Train Loss: 0.0872
+  [Batch 60/66] Train Loss: 0.0645
+Epoch 20: Train Loss=0.0781, Train Acc=97.13% | Val Loss=0.0993, Val Acc=96.25%
+
+Epoch 21/50
+  [Batch 10/66] Train Loss: 0.0657
+  [Batch 20/66] Train Loss: 0.0547
+  [Batch 30/66] Train Loss: 0.1593
+  [Batch 40/66] Train Loss: 0.0759
+  [Batch 50/66] Train Loss: 0.0839
+  [Batch 60/66] Train Loss: 0.0132
+Epoch 21: Train Loss=0.0720, Train Acc=97.37% | Val Loss=0.0899, Val Acc=96.88%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 22/50
+  [Batch 10/66] Train Loss: 0.1516
+  [Batch 20/66] Train Loss: 0.0051
+  [Batch 30/66] Train Loss: 0.0224
+  [Batch 40/66] Train Loss: 0.0152
+  [Batch 50/66] Train Loss: 0.0450
+  [Batch 60/66] Train Loss: 0.0736
+Epoch 22: Train Loss=0.0714, Train Acc=97.33% | Val Loss=0.0795, Val Acc=96.25%
+
+Epoch 23/50
+  [Batch 10/66] Train Loss: 0.2413
+  [Batch 20/66] Train Loss: 0.1061
+  [Batch 30/66] Train Loss: 0.0436
+  [Batch 40/66] Train Loss: 0.1539
+  [Batch 50/66] Train Loss: 0.3442
+  [Batch 60/66] Train Loss: 0.0119
+Epoch 23: Train Loss=0.0641, Train Acc=97.71% | Val Loss=0.1194, Val Acc=96.25%
+
+Epoch 24/50
+  [Batch 10/66] Train Loss: 0.1327
+  [Batch 20/66] Train Loss: 0.0426
+  [Batch 30/66] Train Loss: 0.0748
+  [Batch 40/66] Train Loss: 0.0176
+  [Batch 50/66] Train Loss: 0.0591
+  [Batch 60/66] Train Loss: 0.0923
+Epoch 24: Train Loss=0.0623, Train Acc=97.52% | Val Loss=0.1034, Val Acc=95.00%
+
+Epoch 25/50
+  [Batch 10/66] Train Loss: 0.0160
+  [Batch 20/66] Train Loss: 0.0992
+  [Batch 30/66] Train Loss: 0.0173
+  [Batch 40/66] Train Loss: 0.0453
+  [Batch 50/66] Train Loss: 0.1044
+  [Batch 60/66] Train Loss: 0.0031
+Epoch 25: Train Loss=0.0624, Train Acc=97.28% | Val Loss=0.0758, Val Acc=97.50%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 26/50
+  [Batch 10/66] Train Loss: 0.0289
+  [Batch 20/66] Train Loss: 0.0722
+  [Batch 30/66] Train Loss: 0.0116
+  [Batch 40/66] Train Loss: 0.0101
+  [Batch 50/66] Train Loss: 0.1362
+  [Batch 60/66] Train Loss: 0.1636
+Epoch 26: Train Loss=0.0651, Train Acc=97.61% | Val Loss=0.1260, Val Acc=96.25%
+
+Epoch 27/50
+  [Batch 10/66] Train Loss: 0.0321
+  [Batch 20/66] Train Loss: 0.1227
+  [Batch 30/66] Train Loss: 0.0262
+  [Batch 40/66] Train Loss: 0.0244
+  [Batch 50/66] Train Loss: 0.0412
+  [Batch 60/66] Train Loss: 0.0847
+Epoch 27: Train Loss=0.0528, Train Acc=98.23% | Val Loss=0.0989, Val Acc=96.88%
+
+Epoch 28/50
+  [Batch 10/66] Train Loss: 0.0139
+  [Batch 20/66] Train Loss: 0.1508
+  [Batch 30/66] Train Loss: 0.2058
+  [Batch 40/66] Train Loss: 0.1140
+  [Batch 50/66] Train Loss: 0.0420
+  [Batch 60/66] Train Loss: 0.0085
+Epoch 28: Train Loss=0.0689, Train Acc=97.37% | Val Loss=0.0770, Val Acc=96.88%
+
+Epoch 29/50
+  [Batch 10/66] Train Loss: 0.0028
+  [Batch 20/66] Train Loss: 0.0838
+  [Batch 30/66] Train Loss: 0.0205
+  [Batch 40/66] Train Loss: 0.0408
+  [Batch 50/66] Train Loss: 0.0656
+  [Batch 60/66] Train Loss: 0.0697
+Epoch 29: Train Loss=0.0481, Train Acc=98.14% | Val Loss=0.0728, Val Acc=97.81%
+  → New best model saved to: resultat/resnet_custom_model.pth
+
+Epoch 30/50
+  [Batch 10/66] Train Loss: 0.0412
+  [Batch 20/66] Train Loss: 0.0428
+  [Batch 30/66] Train Loss: 0.1014
+  [Batch 40/66] Train Loss: 0.0064
+  [Batch 50/66] Train Loss: 0.0961
+  [Batch 60/66] Train Loss: 0.0699
+Epoch 30: Train Loss=0.0500, Train Acc=98.38% | Val Loss=0.1018, Val Acc=96.25%
+
+Epoch 31/50
+  [Batch 10/66] Train Loss: 0.0499
+  [Batch 20/66] Train Loss: 0.0381
+  [Batch 30/66] Train Loss: 0.0608
+  [Batch 40/66] Train Loss: 0.0067
+  [Batch 50/66] Train Loss: 0.0223
+  [Batch 60/66] Train Loss: 0.0509
+Epoch 31: Train Loss=0.0576, Train Acc=97.80% | Val Loss=0.1057, Val Acc=95.62%
+
+Epoch 32/50
+  [Batch 10/66] Train Loss: 0.0152
+  [Batch 20/66] Train Loss: 0.0279
+  [Batch 30/66] Train Loss: 0.0336
+  [Batch 40/66] Train Loss: 0.0122
+  [Batch 50/66] Train Loss: 0.0251
+  [Batch 60/66] Train Loss: 0.0655
+Epoch 32: Train Loss=0.0517, Train Acc=98.38% | Val Loss=0.1061, Val Acc=95.00%
+
+Epoch 33/50
+  [Batch 10/66] Train Loss: 0.0146
+  [Batch 20/66] Train Loss: 0.0249
+  [Batch 30/66] Train Loss: 0.0526
+  [Batch 40/66] Train Loss: 0.0041
+  [Batch 50/66] Train Loss: 0.0066
+  [Batch 60/66] Train Loss: 0.0049
+Epoch 33: Train Loss=0.0415, Train Acc=98.47% | Val Loss=0.1012, Val Acc=96.88%
+
+Epoch 34/50
+  [Batch 10/66] Train Loss: 0.0159
+  [Batch 20/66] Train Loss: 0.0694
+  [Batch 30/66] Train Loss: 0.0146
+  [Batch 40/66] Train Loss: 0.0123
+  [Batch 50/66] Train Loss: 0.0730
+  [Batch 60/66] Train Loss: 0.0203
+Epoch 34: Train Loss=0.0459, Train Acc=98.38% | Val Loss=0.0706, Val Acc=97.50%
+
+Epoch 35/50
+  [Batch 10/66] Train Loss: 0.0208
+  [Batch 20/66] Train Loss: 0.0274
+  [Batch 30/66] Train Loss: 0.0216
+  [Batch 40/66] Train Loss: 0.1323
+  [Batch 50/66] Train Loss: 0.0236
+  [Batch 60/66] Train Loss: 0.0432
+Epoch 35: Train Loss=0.0374, Train Acc=98.42% | Val Loss=0.0731, Val Acc=97.50%
+
+Epoch 36/50
+  [Batch 10/66] Train Loss: 0.0079
+  [Batch 20/66] Train Loss: 0.0459
+  [Batch 30/66] Train Loss: 0.0118
+  [Batch 40/66] Train Loss: 0.0065
+  [Batch 50/66] Train Loss: 0.0174
+  [Batch 60/66] Train Loss: 0.0038
+Epoch 36: Train Loss=0.0354, Train Acc=98.76% | Val Loss=0.0655, Val Acc=97.19%
+
+Epoch 37/50
+  [Batch 10/66] Train Loss: 0.0121
+  [Batch 20/66] Train Loss: 0.0024
+  [Batch 30/66] Train Loss: 0.0262
+  [Batch 40/66] Train Loss: 0.0027
+  [Batch 50/66] Train Loss: 0.0024
+  [Batch 60/66] Train Loss: 0.0333
+Epoch 37: Train Loss=0.0285, Train Acc=99.24% | Val Loss=0.0830, Val Acc=96.56%
+
+Epoch 38/50
+  [Batch 10/66] Train Loss: 0.0033
+  [Batch 20/66] Train Loss: 0.0311
+  [Batch 30/66] Train Loss: 0.0082
+  [Batch 40/66] Train Loss: 0.0218
+  [Batch 50/66] Train Loss: 0.0150
+  [Batch 60/66] Train Loss: 0.0228
+Epoch 38: Train Loss=0.0297, Train Acc=99.19% | Val Loss=0.0747, Val Acc=96.56%
+
+Epoch 39/50
+  [Batch 10/66] Train Loss: 0.0139
+  [Batch 20/66] Train Loss: 0.0065
+  [Batch 30/66] Train Loss: 0.0108
+  [Batch 40/66] Train Loss: 0.0387
+  [Batch 50/66] Train Loss: 0.0349
+  [Batch 60/66] Train Loss: 0.1278
+Epoch 39: Train Loss=0.0309, Train Acc=98.90% | Val Loss=0.0580, Val Acc=97.81%
+
+Epoch 40/50
+  [Batch 10/66] Train Loss: 0.0033
+  [Batch 20/66] Train Loss: 0.0250
+  [Batch 30/66] Train Loss: 0.0047
+  [Batch 40/66] Train Loss: 0.0060
+  [Batch 50/66] Train Loss: 0.0047
+  [Batch 60/66] Train Loss: 0.0326
+Epoch 40: Train Loss=0.0262, Train Acc=99.14% | Val Loss=0.0855, Val Acc=96.56%
+
+Epoch 41/50
+  [Batch 10/66] Train Loss: 0.0043
+  [Batch 20/66] Train Loss: 0.0121
+  [Batch 30/66] Train Loss: 0.0014
+  [Batch 40/66] Train Loss: 0.0024
+  [Batch 50/66] Train Loss: 0.0248
+  [Batch 60/66] Train Loss: 0.0029
+Epoch 41: Train Loss=0.0268, Train Acc=99.09% | Val Loss=0.1015, Val Acc=96.56%
+
+Epoch 42/50
+  [Batch 10/66] Train Loss: 0.0631
+  [Batch 20/66] Train Loss: 0.0213
+  [Batch 30/66] Train Loss: 0.0119
+  [Batch 40/66] Train Loss: 0.0040
+  [Batch 50/66] Train Loss: 0.0138
+  [Batch 60/66] Train Loss: 0.0021
+Epoch 42: Train Loss=0.0277, Train Acc=99.19% | Val Loss=0.0766, Val Acc=96.88%
+
+Epoch 43/50
+  [Batch 10/66] Train Loss: 0.0053
+  [Batch 20/66] Train Loss: 0.0029
+  [Batch 30/66] Train Loss: 0.0167
+  [Batch 40/66] Train Loss: 0.0358
+  [Batch 50/66] Train Loss: 0.1108
+  [Batch 60/66] Train Loss: 0.0021
+Epoch 43: Train Loss=0.0258, Train Acc=99.14% | Val Loss=0.0806, Val Acc=96.25%
+
+Epoch 44/50
+  [Batch 10/66] Train Loss: 0.0104
+  [Batch 20/66] Train Loss: 0.1401
+  [Batch 30/66] Train Loss: 0.0158
+  [Batch 40/66] Train Loss: 0.0085
+  [Batch 50/66] Train Loss: 0.0296
+  [Batch 60/66] Train Loss: 0.0241
+Epoch 44: Train Loss=0.0222, Train Acc=99.14% | Val Loss=0.0816, Val Acc=96.56%
+
+Epoch 45/50
+  [Batch 10/66] Train Loss: 0.0071
+  [Batch 20/66] Train Loss: 0.0032
+  [Batch 30/66] Train Loss: 0.0134
+  [Batch 40/66] Train Loss: 0.0616
+  [Batch 50/66] Train Loss: 0.0477
+  [Batch 60/66] Train Loss: 0.0014
+Epoch 45: Train Loss=0.0293, Train Acc=99.00% | Val Loss=0.0782, Val Acc=96.88%
+
+Epoch 46/50
+  [Batch 10/66] Train Loss: 0.0198
+  [Batch 20/66] Train Loss: 0.0100
+  [Batch 30/66] Train Loss: 0.0438
+  [Batch 40/66] Train Loss: 0.0037
+  [Batch 50/66] Train Loss: 0.0190
+  [Batch 60/66] Train Loss: 0.0327
+Epoch 46: Train Loss=0.0220, Train Acc=99.28% | Val Loss=0.0904, Val Acc=96.25%
+
+Epoch 47/50
+  [Batch 10/66] Train Loss: 0.0166
+  [Batch 20/66] Train Loss: 0.0041
+  [Batch 30/66] Train Loss: 0.0016
+  [Batch 40/66] Train Loss: 0.0173
+  [Batch 50/66] Train Loss: 0.0116
+  [Batch 60/66] Train Loss: 0.0108
+Epoch 47: Train Loss=0.0208, Train Acc=99.38% | Val Loss=0.0829, Val Acc=96.56%
+
+Epoch 48/50
+  [Batch 10/66] Train Loss: 0.0039
+  [Batch 20/66] Train Loss: 0.0099
+  [Batch 30/66] Train Loss: 0.0036
+  [Batch 40/66] Train Loss: 0.0218
+  [Batch 50/66] Train Loss: 0.0121
+  [Batch 60/66] Train Loss: 0.0057
+Epoch 48: Train Loss=0.0262, Train Acc=99.04% | Val Loss=0.0796, Val Acc=96.56%
+
+Epoch 49/50
+  [Batch 10/66] Train Loss: 0.0304
+  [Batch 20/66] Train Loss: 0.0162
+  [Batch 30/66] Train Loss: 0.0193
+  [Batch 40/66] Train Loss: 0.0058
+  [Batch 50/66] Train Loss: 0.0290
+  [Batch 60/66] Train Loss: 0.0018
+Epoch 49: Train Loss=0.0239, Train Acc=99.09% | Val Loss=0.0790, Val Acc=96.56%
+
+Epoch 50/50
+  [Batch 10/66] Train Loss: 0.0041
+  [Batch 20/66] Train Loss: 0.0173
+  [Batch 30/66] Train Loss: 0.0353
+  [Batch 40/66] Train Loss: 0.0346
+  [Batch 50/66] Train Loss: 0.0423
+  [Batch 60/66] Train Loss: 0.0054
+Epoch 50: Train Loss=0.0289, Train Acc=99.00% | Val Loss=0.0697, Val Acc=96.56%
+
+Training finished. Best Val Acc: 97.81%
+Loaded best model from: resultat/resnet_custom_model.pth
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: uploading history steps 49-49, summary, console lines 461-469
+wandb: 
+wandb: Run history:
+wandb:      epoch ▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇███
+wandb:         lr ███████████████▃▃▃▃▃▃▃▃▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:  train_acc ▁▃▃▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇▇▇████████████████
+wandb: train_loss █▆▅▅▅▅▄▄▄▄▄▃▃▃▃▂▂▂▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    val_acc ▃▂▄▆▄▆▇▆▆▅▆▇▁▇▆██████████▇▇█████████████
+wandb:   val_loss ▃▄▂▂▂▂▁▂▂▂▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:      epoch 50
+wandb:         lr 0.0
+wandb:  train_acc 0.98997
+wandb: train_loss 0.02888
+wandb:    val_acc 0.96562
+wandb:   val_loss 0.06968
+wandb: 
+wandb: View run balmy-snow-10 at: https://wandb.ai/nkje24-aalborg-universitet/horses-vs-zebras/runs/shwbnrw2
+wandb: View project at: https://wandb.ai/nkje24-aalborg-universitet/horses-vs-zebras
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20251118_134812-shwbnrw2/logs
+
+Final TEST results: Loss=0.0819, Acc=97.03%
+Confusion matrix:
+[[ 64   5]
+ [  1 132]]

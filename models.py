@@ -1,10 +1,9 @@
 """
 In this script you'll find all models for this mini-Deep Learning project.
 
-This file implements two ResNet-18 based models:
-
-1) Pretrained ResNet-18 (transfer learning)
-2) Custom ResNet-18 (built manually using BasicBlock and residual connections)
+Implements two ResNet-18 based models:
+1) Pretrained ResNet-18 (transfer learning fine-tuned on my data)
+2) Custom ResNet-18 (built manually using BasicBlock and residual connections inspired from builders guide, dive into deep learning book)
 
 """
 
@@ -12,12 +11,13 @@ This file implements two ResNet-18 based models:
 import torch
 from torch import nn
 from torchvision import models
-import config
+import config_data
+import config_model
 
 
 #________________________________________________________________________________________________________________________________
 #
-# Helper: Count parameters (used in documentation)
+# Helper: Count parameters
 #________________________________________________________________________________________________________________________________
 
 def count_trainable_parameters(model: nn.Module) -> int:
@@ -27,16 +27,16 @@ def count_trainable_parameters(model: nn.Module) -> int:
 
 #________________________________________________________________________________________________________________________________
 #
-# MODEL 1 — Pretrained ResNet-18 (Transfer Learning)
+# MODEL 1: Pretrained ResNet-18 (Transfer Learning)
 #________________________________________________________________________________________________________________________________
 
 def build_pretrained_model() -> nn.Module:
     """
-    Pretrained ResNet-18 from ImageNet, adapted to our NUM_CLASSES.
+    Pretrained ResNet-18 from ImageNet, adapted to NUM_CLASSES.
     Backbone is kept trainable since the model uses fine-tuning
     """
 
-    # Load pretrained weights  (Transfer Learning concept)
+    # Load pretrained weights  (transfer Learning concept)
     model = models.resnet18(weights=models.ResNet18_Weights.IMAGENET1K_V1)
 
     # Backbone uses pretrained weights; gradients are enabled so it can be fine-tuned
@@ -45,9 +45,9 @@ def build_pretrained_model() -> nn.Module:
         for param in model.parameters():
             param.requires_grad = False
 
-    # Replace final FC layer  (Adjust classifier head)
+    # Replace final FC layer  (Adjusting classifier head)
     in_features = model.fc.in_features
-    model.fc = nn.Linear(in_features, config.NUM_CLASSES)
+    model.fc = nn.Linear(in_features, config_data.NUM_CLASSES)
 
     # Ensure head is trainable: new classification layer must learn task specific features,
     # backbone may be frozen to keep pretrained representations stable,
@@ -56,7 +56,7 @@ def build_pretrained_model() -> nn.Module:
         param.requires_grad = True
 
     # Move model to device  (GPU acceleration)
-    model = model.to(config.DEVICE)
+    model = model.to(config_data.DEVICE)
 
     # Parameter count (Model complexity)
     print(f"[Pretrained ResNet-18] Trainable parameters: {count_trainable_parameters(model)}")
@@ -66,7 +66,7 @@ def build_pretrained_model() -> nn.Module:
 
 #________________________________________________________________________________________________________________________________
 #
-# MODEL 2 — Custom ResNet-18 (Manual Implementation)
+# MODEL 2: Custom ResNet-18 (Manual Implementation)
 #________________________________________________________________________________________________________________________________
 
 class BasicBlock(nn.Module):
@@ -136,7 +136,7 @@ class BasicBlock(nn.Module):
 
 class CustomResNet18(nn.Module):
     """
-    Manual implementation of ResNet-18  Architecture from CV pensum)
+    Builidng ResNet 18
 
     KEY STRUCTURE:
     - Conv7×7 stem + MaxPool  aggressive spatial reduction)
@@ -264,16 +264,16 @@ class CustomResNet18(nn.Module):
 
 #________________________________________________________________________________________________________________________________
 #
-# MODEL FACTORY — Based on config.MODEL_TYPE
+# MODEL FACTORY: Based on config_model.MODEL_TYPE
 #________________________________________________________________________________________________________________________________
 
 def build_model_from_config() -> nn.Module:
     """Return either pretrained model or custom ResNet-18."""
-    if config.MODEL_TYPE == "resnet_pretrained":
+    if config_model.MODEL_TYPE == "resnet_pretrained":
         return build_pretrained_model()
-    elif config.MODEL_TYPE == "resnet_custom":
-        model = CustomResNet18(num_classes=config.NUM_CLASSES).to(config.DEVICE)
+    elif config_model.MODEL_TYPE == "resnet_custom":
+        model = CustomResNet18(num_classes=config_data.NUM_CLASSES).to(config_data.DEVICE)
         print(f"[Custom ResNet-18] Trainable parameters: {count_trainable_parameters(model)}")
         return model
     else:
-        raise ValueError(f"Unknown MODEL_TYPE: {config.MODEL_TYPE}")
+        raise ValueError(f"Unknown MODEL_TYPE: {config_model.MODEL_TYPE}")

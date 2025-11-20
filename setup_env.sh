@@ -13,4 +13,4 @@ pip install --upgrade pip
 # Install all project dependencies
 pip install -r requirements.txt
 
-echo "Done! Remember to run: source venv/bin/activate before working in this project."
+echo "run: source venv/bin/activate before working in this project."

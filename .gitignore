@@ -24,3 +24,12 @@ resultat/
 
 # (Optional) dataset – fjern denne linje hvis du VIL versionere data
 datasets/
+
+# image for gradcam i første omgang - ret til slut 
+images_for_gradcam/
+
+# project log
+PROJECT_LOG.md  
+
+# streamlit app
+app.py  
